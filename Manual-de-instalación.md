@@ -14,3 +14,4 @@ dentro del proyecto damos doble click en el archivo buscaminas.jar y a jugar!!
 
 Como consejo personal recomiendo guardar la carpeta del proyecto en un lugar donde sepamos que está a salvo y después crear un acceso directo
 en el escritorio para ahorrarnos el tener que buscar dentro de la carpeta y además el poder modificar algún fichero accidentalmente 
+### [Volver a indice](https://github.com/rgarciaG01/3-Base-Buscaminas-Github/wiki)
