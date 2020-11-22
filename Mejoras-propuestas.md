@@ -8,3 +8,5 @@ Las mejoras propuestas son las siguientes:
 
 ![](https://github.com/rgarciaG01/3-Base-Buscaminas-Github/blob/master/imagenesWiki/explota.PNG)
 ### Pequeñas mejoras estéticas...
+
+### [Volver a indíce](https://github.com/rgarciaG01/3-Base-Buscaminas-Github/wiki)
