@@ -13,3 +13,4 @@ Creado por Ricardo Martín García como proyecto para la asignatura de Desarroll
 
 ![](https://github.com/rgarciaG01/3-Base-Buscaminas-Github/blob/master/imagenesWiki/presentacion.PNG)
 
+### [Volver a indíce](https://github.com/rgarciaG01/3-Base-Buscaminas-Github/wiki)
