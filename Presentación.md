@@ -10,3 +10,6 @@ Creado por Ricardo Martín García como proyecto para la asignatura de Desarroll
  destapemos nos dará una pequeña pista de cuantas minas hay a su alrededor y nosotros tendremos que
  deducir a partir de ella donde están las minas y por consecuencia donde **no** tenemos que cliquear 
 
+
+![](https://github.com/rgarciaG01/3-Base-Buscaminas-Github/blob/master/imagenesWiki/presentacion.PNG)
+
