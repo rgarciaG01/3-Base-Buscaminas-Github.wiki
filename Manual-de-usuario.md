@@ -22,3 +22,5 @@ Cada número nos indica cuantas minas hay a su alrededor(de la casilla a la que 
 nuestro próximo movimiento.
 El juego acaba cuando hemos activado una mina(explota) o por el contrario si encontramos todas las minas, es decir, hemos destapado 
 todas las casillas que no eran minas  
+
+### [Volver a indice](https://github.com/rgarciaG01/3-Base-Buscaminas-Github/wiki)
